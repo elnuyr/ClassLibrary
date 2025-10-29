@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|c:\\users\\nesir\\source\\repos\\classlibrary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\assistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\assistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nesir\\source\\repos\\ClassLibrary\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,24 +26,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Assistant.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Assistant.cs",
               "RelativeDocumentMoniker": "..\\Models\\Assistant.cs",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\Models\\Assistant.cs",
               "RelativeToolTip": "..\\Models\\Assistant.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T20:26:16.749Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Models.csproj",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Models.csproj",
               "RelativeDocumentMoniker": "..\\Models\\Models.csproj",
@@ -51,8 +51,7 @@
               "RelativeToolTip": "..\\Models\\Models.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-10-29T20:06:44.886Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-29T20:06:44.886Z"
             },
             {
               "$type": "Document",
@@ -62,33 +61,33 @@
               "RelativeDocumentMoniker": "..\\Models\\Manager.cs",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\Models\\Manager.cs",
               "RelativeToolTip": "..\\Models\\Manager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T20:11:32.97Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "..\\Models\\Employee.cs",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\Models\\Employee.cs",
               "RelativeToolTip": "..\\Models\\Employee.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T20:07:03.359Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T20:05:55.179Z",
               "EditorCaption": ""
