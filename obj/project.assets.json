@@ -32,9 +32,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\ClassLibrary.csproj",
-      "projectName": "ClassLibrary",
-      "projectPath": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\ClassLibrary.csproj",
+      "projectUniqueName": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\TaskClassLibrary.csproj",
+      "projectName": "TaskClassLibrary",
+      "projectPath": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\TaskClassLibrary.csproj",
       "packagesPath": "C:\\Users\\nesir\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\obj\\",
       "projectStyle": "PackageReference",

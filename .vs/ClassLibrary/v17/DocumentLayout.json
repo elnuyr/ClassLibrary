@@ -3,6 +3,13 @@
   "WorkspaceRootPath": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|c:\\users\\nesir\\source\\repos\\classlibrary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -10,13 +17,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\assistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|c:\\users\\nesir\\source\\repos\\classlibrary\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90B14DC8-0F19-4474-B089-013C241C29D1}|ClassLibrary.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C4BB9AD-3DDD-473D-B019-90DC81339960}|..\\Models\\Models.csproj|c:\\users\\nesir\\source\\repos\\models\\models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Assistant.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Assistant.cs",
               "RelativeDocumentMoniker": "..\\Models\\Assistant.cs",
@@ -43,8 +43,8 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Models",
+              "DocumentIndex": 1,
+              "Title": "Models.csproj",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Models.csproj",
               "RelativeDocumentMoniker": "..\\Models\\Models.csproj",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\Models\\Models.csproj",
@@ -56,7 +56,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Manager.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Manager.cs",
               "RelativeDocumentMoniker": "..\\Models\\Manager.cs",
@@ -69,20 +69,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "..\\Models\\Employee.cs",
               "ToolTip": "C:\\Users\\nesir\\source\\repos\\Models\\Employee.cs",
               "RelativeToolTip": "..\\Models\\Employee.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-29T20:07:03.359Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\ClassLibrary\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
